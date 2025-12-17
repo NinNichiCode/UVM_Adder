@@ -1,0 +1,181 @@
+# do run.do
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt".  Locker is admin@DESKTOP-5D0IKE6.
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt1".  Locker is admin@DESKTOP-5D0IKE6.
+# ** Warning: (vlib-34) Library already exists at "work".
+# --- Compiling RTL ---
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 08:55:03 on Dec 12,2025
+# vlog -sv ../tb/add_if.sv 
+# -- Compiling interface add_if
+# 
+# Top level modules:
+# 	--none--
+# End time: 08:55:03 on Dec 12,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 08:55:03 on Dec 12,2025
+# vlog -sv ../adder.v 
+# -- Compiling module adder
+# 
+# Top level modules:
+# 	adder
+# End time: 08:55:03 on Dec 12,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# --- Compiling UVC Package ---
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 08:55:03 on Dec 12,2025
+# vlog -sv "+incdir+../uvc/env" "+incdir+../uvc/seq" "+incdir+../uvc/tests" ../uvc/env/add_pkg.sv 
+# -- Compiling package add_pkg
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# ** Note: (vlog-2286) ../uvc/env/add_pkg.sv(3): Using implicit +incdir+D:/questasim_b_install/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# 
+# Top level modules:
+# 	--none--
+# End time: 08:55:04 on Dec 12,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# --- Compiling Top Module ---
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 08:55:04 on Dec 12,2025
+# vlog -sv ../tb/top.sv 
+# ** Note: (vlog-2286) ../tb/top.sv(4): Using implicit +incdir+D:/questasim_b_install/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Compiling package top_sv_unit
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# -- Importing package add_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 08:55:05 on Dec 12,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# --- Compilation successful! ---
+# --- Starting Simulation ---
+# vsim top "+UVM_TESTNAME=add_test" 
+# Start time: 08:55:05 on Dec 12,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# //  Questa Sim-64
+# //  Version 10.7c win64 Aug 18 2018
+# //
+# //  Copyright 1991-2018 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.add_if(fast)
+# Loading mtiUvm.uvm_pkg
+# Loading work.add_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading D:/questasim_b_install/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: admin  Hostname: DESKTOP-5D0IKE6  ProcessID: 13352
+#           Attempting to use alternate WLF file "./wlft39rwsa".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft39rwsa
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(216) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test add_test...
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# ------------------------------------------------------------------
+# Name                       Type                        Size  Value
+# ------------------------------------------------------------------
+# uvm_test_top               add_test                    -     @471 
+#   env                      add_env                     -     @478 
+#     agent                  add_agent                   -     @485 
+#       driver               add_driver                  -     @500 
+#         rsp_port           uvm_analysis_port           -     @515 
+#         seq_item_port      uvm_seq_item_pull_port      -     @507 
+#       golden               add_golden                  -     @538 
+#         item_golden_port   uvm_analysis_port           -     @545 
+#       monitor              add_monitor                 -     @523 
+#         item_send_port     uvm_analysis_port           -     @530 
+#       seqr                 uvm_sequencer               -     @553 
+#         rsp_export         uvm_analysis_export         -     @560 
+#         seq_item_export    uvm_seq_item_pull_imp       -     @654 
+#         arbitration_queue  array                       0     -    
+#         lock_queue         array                       0     -    
+#         num_last_reqs      integral                    32    'd1  
+#         num_last_rsps      integral                    32    'd1  
+#     scoreboard             add_scoreboard              -     @492 
+#       item_golden_imp      uvm_tlm_analysis_fifo #(T)  -     @717 
+#         analysis_export    uvm_analysis_imp            -     @756 
+#         get_ap             uvm_analysis_port           -     @748 
+#         get_peek_export    uvm_get_peek_imp            -     @732 
+#         put_ap             uvm_analysis_port           -     @740 
+#         put_export         uvm_put_imp                 -     @724 
+#       item_got_imp         uvm_tlm_analysis_fifo #(T)  -     @670 
+#         analysis_export    uvm_analysis_imp            -     @709 
+#         get_ap             uvm_analysis_port           -     @701 
+#         get_peek_export    uvm_get_peek_imp            -     @685 
+#         put_ap             uvm_analysis_port           -     @693 
+#         put_export         uvm_put_imp                 -     @677 
+# ------------------------------------------------------------------
+# 
+# UVM_INFO ../uvc/env/../seq/add_seq.sv(14) @ 5000: uvm_test_top.env.agent.seqr@@seq [add_seq] add_seq: finished one req at time 5000
+# UVM_INFO ../uvc/env/./add_scoreboard.sv(27) @ 5001: uvm_test_top.env.scoreboard [SB]  PASSED, a = 1, b =1, sum = 0 <> a_gol = 1, b_gol = 1, sum_gol = 0
+# UVM_INFO ../uvc/env/../seq/add_seq.sv(14) @ 15000: uvm_test_top.env.agent.seqr@@seq [add_seq] add_seq: finished one req at time 15000
+# UVM_INFO ../uvc/env/./add_scoreboard.sv(27) @ 15001: uvm_test_top.env.scoreboard [SB]  PASSED, a = 0, b =0, sum = 0 <> a_gol = 0, b_gol = 0, sum_gol = 0
+# UVM_INFO ../uvc/env/../seq/add_seq.sv(14) @ 25000: uvm_test_top.env.agent.seqr@@seq [add_seq] add_seq: finished one req at time 25000
+# UVM_INFO ../uvc/env/./add_scoreboard.sv(27) @ 25001: uvm_test_top.env.scoreboard [SB]  PASSED, a = 0, b =0, sum = 0 <> a_gol = 0, b_gol = 0, sum_gol = 0
+# UVM_INFO ../uvc/env/../seq/add_seq.sv(14) @ 35000: uvm_test_top.env.agent.seqr@@seq [add_seq] add_seq: finished one req at time 35000
+# UVM_INFO ../uvc/env/./add_scoreboard.sv(27) @ 35001: uvm_test_top.env.scoreboard [SB]  PASSED, a = 0, b =0, sum = 0 <> a_gol = 0, b_gol = 0, sum_gol = 0
+# UVM_INFO ../uvc/env/../seq/add_seq.sv(14) @ 45000: uvm_test_top.env.agent.seqr@@seq [add_seq] add_seq: finished one req at time 45000
+# UVM_INFO ../uvc/env/./add_scoreboard.sv(27) @ 45001: uvm_test_top.env.scoreboard [SB]  PASSED, a = 0, b =1, sum = 1 <> a_gol = 0, b_gol = 1, sum_gol = 1
+# UVM_INFO ../uvc/env/../seq/add_seq.sv(14) @ 55000: uvm_test_top.env.agent.seqr@@seq [add_seq] add_seq: finished one req at time 55000
+# UVM_INFO ../uvc/env/./add_scoreboard.sv(27) @ 55001: uvm_test_top.env.scoreboard [SB]  PASSED, a = 0, b =1, sum = 1 <> a_gol = 0, b_gol = 1, sum_gol = 1
+# UVM_INFO ../uvc/env/../seq/add_seq.sv(14) @ 65000: uvm_test_top.env.agent.seqr@@seq [add_seq] add_seq: finished one req at time 65000
+# UVM_INFO ../uvc/env/./add_scoreboard.sv(27) @ 65001: uvm_test_top.env.scoreboard [SB]  PASSED, a = 0, b =0, sum = 0 <> a_gol = 0, b_gol = 0, sum_gol = 0
+# UVM_INFO ../uvc/env/../seq/add_seq.sv(14) @ 75000: uvm_test_top.env.agent.seqr@@seq [add_seq] add_seq: finished one req at time 75000
+# UVM_INFO ../uvc/env/./add_scoreboard.sv(27) @ 75001: uvm_test_top.env.scoreboard [SB]  PASSED, a = 0, b =1, sum = 1 <> a_gol = 0, b_gol = 1, sum_gol = 1
+# UVM_INFO ../uvc/env/../seq/add_seq.sv(14) @ 85000: uvm_test_top.env.agent.seqr@@seq [add_seq] add_seq: finished one req at time 85000
+# UVM_INFO ../uvc/env/./add_scoreboard.sv(27) @ 85001: uvm_test_top.env.scoreboard [SB]  PASSED, a = 1, b =1, sum = 0 <> a_gol = 1, b_gol = 1, sum_gol = 0
+# UVM_INFO ../uvc/env/../seq/add_seq.sv(14) @ 95000: uvm_test_top.env.agent.seqr@@seq [add_seq] add_seq: finished one req at time 95000
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 95000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../uvc/env/../tests/base_test.sv(38) @ 95000: uvm_test_top [BASE_TEST] ** PASSED **
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   25
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [BASE_TEST]     1
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     9
+# [TEST_DONE]     1
+# [UVMTOP]     1
+# [add_seq]    10
+# ** Note: $finish    : D:/questasim_b_install/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 95 ns  Iteration: 64  Instance: /top
+# End time: 08:55:10 on Dec 12,2025, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 2
